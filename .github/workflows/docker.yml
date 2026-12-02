@@ -1,13 +1,8 @@
 name: Build OpenEMS Docker Image
 
 on:
+  # Gated until Aurex imports the Docker tooling.
   workflow_dispatch:
-  push:
-    branches:
-      - develop
-      - main
-    tags:
-      - "*.*.*"
     
 jobs:
   docker:
@@ -65,12 +60,12 @@ jobs:
         uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         with:
           images: |
-            openems/${{ matrix.image }}
-            ghcr.io/openems/${{ matrix.image }}
+            aurexcv/${{ matrix.image }}
+            ghcr.io/aurex-energy/${{ matrix.image }}
           labels: |
-            org.opencontainers.image.authors=OpenEMS
-            org.opencontainers.image.title=OpenEMS ${{ matrix.image }}
-            org.opencontainers.image.vendor=OpenEMS <openems.io>
+            org.opencontainers.image.authors=Aurex Energy
+            org.opencontainers.image.title=Aurex Energy ${{ matrix.image }}
+            org.opencontainers.image.vendor=Aurex Energy
           tags: |
             type=semver,pattern={{raw}},enable=${{ startsWith(github.ref, 'refs/tags/') }}
             type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}

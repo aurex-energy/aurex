@@ -3,6 +3,8 @@ name: oe-junit
 description: Use when writing or fixing Java tests in the OpenEMS OSGi/bnd workspace, including JUnit 4 and JUnit Jupiter tests.
 ---
 
+> **Next Pull prerequisite:** The Gradle wrapper and bundle workspace needed to run these tests are not imported yet.
+
 # OpenEMS Java Test Skill
 
 Use this skill when writing or fixing Java Edge/Backend tests.
@@ -77,4 +79,11 @@ On Windows PowerShell:
 ```powershell
 .\gradlew.bat :bundle.name:test
 .\gradlew.bat :bundle.name:checkstyleTest
+```
+
+On Linux/macOS (Bash):
+
+```bash
+./gradlew :bundle.name:test
+./gradlew :bundle.name:checkstyleTest
 ```

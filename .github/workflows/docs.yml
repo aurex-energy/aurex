@@ -1,8 +1,7 @@
 name: Build Docs
 on:
-  push:
-    branches:
-      - develop
+  # Gated until Aurex imports the Gradle build.
+  workflow_dispatch:
 
 jobs:
   build-docs:
@@ -20,13 +19,13 @@ jobs:
       - name: Build Javadocs
         run: ./gradlew buildAggregatedJavadocs --continue
 
-      - name: Build Antora-docs for openems.io
+      - name: Build Antora docs for Aurex Energy
         run: ./gradlew buildAntoraDocs --continue
 
       - name: Deploy to GitHub pages
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           personal_token: ${{ secrets.DOCS }}
-          external_repository: OpenEMS/openems.io
-          publish_branch: master
+          external_repository: aurex-energy/docs
+          publish_branch: main
           publish_dir: build/www

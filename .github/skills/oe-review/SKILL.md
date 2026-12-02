@@ -1,22 +1,30 @@
 ---
 name: oe-review
-description: Base review skill for FEMS/OpenEMS code reviews. Always apply CLEAN_CODE and add language-specific checks from JAVA.md and TYPESCRIPT.md.
+description: Base review skill for Aurex/OpenEMS code reviews. Always apply CLEAN_CODE and add language-specific checks from JAVA.md and TYPESCRIPT.md.
 ---
+
+> **Next Pull prerequisite:** `AGENTS.md` and `ui/AGENTS.md` are not in this import yet; until they arrive, skip those repository-specific instructions.
 
 ## Scope
 
-Limit the review to files changed or newly added on the current branch (compared to `develop`, the PR target branch). Use this exact command (do not use "cd" to navigate to the project directory, the shell is already in the project directory):
+Limit the review to files changed or newly added on the current branch, compared to the pull request's target branch. In the current Aurex checkout, use `origin/main` unless the pull request targets another branch. Do not use "cd" to navigate to the project directory; the shell is already in the project directory.
 
+On Windows PowerShell:
 ```powershell
-git --no-pager diff develop...
+git --no-pager diff origin/main...
+```
+
+On Linux/macOS (Bash):
+```bash
+git --no-pager diff origin/main...
 ```
 
 - Review only changed/new files unless the user explicitly asks for a broader audit.
 - Avoid unrelated refactor requests unless they are needed to prevent a bug.
 
-Before starting, read `AGENTS.md` and `.github/skills/oe-review/CLEAN_CODE.md` (background: the published coding guidelines at https://openems.github.io/openems.io/openems/latest/development/coding-guidelines.html), then the language guide per changed file: `.java` -> `JAVA.md` (Java 21/25 features, Optional/Stream, concurrency, exceptions, checklist); `.ts`/`.tsx`/`.js`/`.jsx` -> `TYPESCRIPT.md` (type safety, strictness, async, immutability, lint/tests). Apply all relevant guides for multi-language changes.
+Before starting, read `AGENTS.md` when present (it arrives at Next Pull), `.github/skills/oe-review/CLEAN_CODE.md` (background: the published coding guidelines at https://openems.github.io/openems.io/openems/latest/development/coding-guidelines.html), then the language guide per changed file: `.java` -> `JAVA.md` (Java 21/25 features, Optional/Stream, concurrency, exceptions, checklist); `.ts`/`.tsx`/`.js`/`.jsx` -> `TYPESCRIPT.md` (type safety, strictness, async, immutability, lint/tests). Apply all relevant guides for multi-language changes.
 
-If any changed file is under `ui/`, additionally read `ui/AGENTS.md` and verify every changed UI file against it, running the checks it prescribes and reporting any violation.
+If any changed file is under `ui/`, additionally read `ui/AGENTS.md` when present (it arrives at Next Pull) and verify every changed UI file against it, running the checks it prescribes and reporting any violation.
 
 ---
 
