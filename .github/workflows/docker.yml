@@ -1,13 +1,8 @@
 name: Build OpenEMS Docker Image
 
 on:
+  # Gated until Aurex determines Docker publishing targets and imports the Docker tooling.
   workflow_dispatch:
-  push:
-    branches:
-      - develop
-      - main
-    tags:
-      - "*.*.*"
     
 jobs:
   docker:

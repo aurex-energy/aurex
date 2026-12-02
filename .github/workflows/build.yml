@@ -1,11 +1,7 @@
 name: Build OpenEMS
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
-  push:
-    branches:
-      - main
-      - develop
+  # Gated until Aurex imports the Gradle wrapper, UI, and .bndrun build scaffolding.
+  workflow_dispatch:
   
 jobs:
   build-java:

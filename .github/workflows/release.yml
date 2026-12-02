@@ -1,9 +1,8 @@
 name: Prepare OpenEMS Release
 
 on:
-  push:
-    tags:
-      - "*.*.*"
+  # Gated until Aurex imports the Gradle wrapper, UI, and release build scaffolding.
+  workflow_dispatch:
   
 jobs:
   build-java:

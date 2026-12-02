@@ -1,8 +1,7 @@
 name: Build Docs
 on:
-  push:
-    branches:
-      - develop
+  # Gated until Aurex imports the Gradle build and provides a documentation target.
+  workflow_dispatch:
 
 jobs:
   build-docs:
