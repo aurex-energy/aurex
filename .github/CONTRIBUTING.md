@@ -27,13 +27,13 @@ By contributing, you agree to respect the [Code of Conduct](CODE_OF_CONDUCT.md) 
 
 A great way to contribute to the project is to send a detailed report when you encounter an issue. We always appreciate a well-written, thorough bug report, and will thank you for it!
 
-To maintain clear and organized communication, all discussions should take place in the [OpenEMS Community forum](https://community.openems.io/). This helps keep everything together and ensures that conversations are streamlined and accessible to all contributors.
+To maintain clear and organized communication, please use the [Aurex Energy support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L) for questions and discussion.
 
-⚠️ *Please refrain from opening empty pull requests solely for the purpose of discussing ideas. Instead, utilize the forum to share and refine your concepts before submitting any code changes.*
+⚠️ *Please refrain from opening empty pull requests solely for the purpose of discussing ideas. Instead, use the support channel to share and refine your concepts before submitting code changes.*
 
 ## 💡 Feature Requests
 
-Similar to issue reports, feature requests should be submitted to the [OpenEMS Community forum](https://community.openems.io/) for discussion. This helps ensure that all ideas are properly reviewed and discussed by the community.
+Similar to issue reports, feature requests can be discussed in the [Aurex Energy support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L) before implementation. This helps ensure that ideas are reviewed before work begins.
 
 When submitting a feature request, please be clear about the intended outcome and how it would relate to existing features. Providing detailed information helps in evaluating the request more effectively.
 
@@ -43,10 +43,10 @@ When submitting a feature request, please be clear about the intended outcome an
 
 We welcome pull-requests! While we will consider all submissions, we cannot promise that every request will be accepted.
 
-To increase your changes of a merged pull-requests and help us review your code, please follow our [coding guidelines](https://openems.github.io/openems.io/openems/latest/development/coding-guidelines.html).
+To improve the chances of your pull request being merged and help us review your code, follow the conventions in the relevant project and consult the [Aurex documentation repository](https://github.com/aurex-energy/docs).
 
 ## 📁 Documentation
 
-The documentation site for OpenEMS is hosted on [https://openems.github.io/openems.io/openems/latest](https://openems.github.io/openems.io/openems/latest). We greatly appreciate contributions that improve the quality and clarity of our documentation.
+The [Aurex documentation repository](https://github.com/aurex-energy/docs) is the home for project documentation. We greatly appreciate contributions that improve its quality and clarity.
 
-If you would like to contribute by updating or adding a page, please refer to our  [Contribute/Documentation](https://openems.github.io/openems.io/openems/latest/development/documentation.html) guide for detailed instructions on how to contribute effectively to the OpenEMS documentation.
+If you would like to contribute by updating or adding a page, please refer to the instructions in that repository.
