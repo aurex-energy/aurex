@@ -1,10 +1,6 @@
 ---
 name: oe-java-format
 description: Use when creating or modifying Java files in the OpenEMS workspace, to apply and verify Eclipse autoformatting and Organize Imports on the changed files.
----
-
-> **Next Pull prerequisite:** `cnf/formatter.properties` is not imported yet; it arrives with the Gradle and `cnf/` files.
-
 # OpenEMS Java Format Skill
 
 ## Requirement
