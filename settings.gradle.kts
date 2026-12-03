@@ -41,7 +41,7 @@ plugins {
 	id("biz.aQute.bnd.workspace")
 }
 
-rootProject.name = "openems"
+rootProject.name = "aurex-ems"
 
 include(
 	":io.openems.backend.application",
