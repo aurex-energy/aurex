@@ -1,4 +1,4 @@
-name: Build OpenEMS Docker Image
+name: Build Aurex Docker Image
 
 on:
   # Gated until Aurex imports the Docker tooling.
@@ -29,13 +29,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        
+
       - name: Set up QEMU
         uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
-        
+
       - name: Get cleaned branch name
         id: clean_name
         run: |
@@ -64,7 +64,7 @@ jobs:
             ghcr.io/aurex-energy/${{ matrix.image }}
           labels: |
             org.opencontainers.image.authors=Aurex Energy
-            org.opencontainers.image.title=Aurex Energy ${{ matrix.image }}
+            org.opencontainers.image.title=Aurex ${{ matrix.image }}
             org.opencontainers.image.vendor=Aurex Energy
           tags: |
             type=semver,pattern={{raw}},enable=${{ startsWith(github.ref, 'refs/tags/') }}
