@@ -1,62 +1,61 @@
 version: 2
 updates:
-# Re-enable the Maven, npm, and pip blocks at Next Pull when their directories exist.
-#   - package-ecosystem: "maven"
-#     directory: "/cnf"
-#     schedule:
-#       interval: "weekly"
-#     open-pull-requests-limit: 10
-#     groups:
-#       influxdb:
-#         patterns:
-#           - "com.influxdb:*"
-#       fastexcel:
-#         patterns:
-#           - "org.dhatim:fastexcel"
-#           - "org.dhatim:fastexcel-reader"
-#           - "com.fasterxml:aalto-xml"
-#       bouncycastle:
-#         patterns:
-#           - "org.bouncycastle:*"
-#       pax-logging:
-#         patterns:
-#           - "org.ops4j.pax.logging:*"
-#       guava:
-#         patterns:
-#           - "com.google.guava:*"
-#       jackson:
-#         patterns:
-#           - "com.fasterxml.jackson.*:*"
-#       prometheus:
-#         patterns:
-#           - "io.prometheus:*"
-#       squareup:
-#         patterns:
-#           - "com.squareup.*:*"
-#       tribuo:
-#         patterns:
-#           - "org.tribuo:*"
-#       ocpp:
-#         patterns:
-#           - "eu.chargetime.ocpp:*"
-#       olcut:
-#         patterns:
-#           - "com.oracle.labs.olcut:*"
-#       auth0:
-#         patterns:
-#           - "com.auth0:*"
-#       mockito:
-#         patterns:
-#           - "org.mockito:*"
-#       junit:
-#         patterns:
-#           - "org.junit.jupiter:*"
-#           - "org.junit.platform:*"
-#           - "org.junit.vintage:*"
-#       bytebuddy:
-#         patterns:
-#           - "net.bytebuddy:*"
-#
+  - package-ecosystem: "maven"
+    directory: "/cnf"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      influxdb:
+        patterns:
+          - "com.influxdb:*"
+      fastexcel:
+        patterns:
+          - "org.dhatim:fastexcel"
+          - "org.dhatim:fastexcel-reader"
+          - "com.fasterxml:aalto-xml"
+      bouncycastle:
+        patterns:
+          - "org.bouncycastle:*"
+      pax-logging:
+        patterns:
+          - "org.ops4j.pax.logging:*"
+      guava:
+        patterns:
+          - "com.google.guava:*"
+      jackson:
+        patterns:
+          - "com.fasterxml.jackson.*:*"
+      prometheus:
+        patterns:
+          - "io.prometheus:*"
+      squareup:
+        patterns:
+          - "com.squareup.*:*"
+      tribuo:
+        patterns:
+          - "org.tribuo:*"
+      ocpp:
+        patterns:
+          - "eu.chargetime.ocpp:*"
+      olcut:
+        patterns:
+          - "com.oracle.labs.olcut:*"
+      auth0:
+        patterns:
+          - "com.auth0:*"
+      mockito:
+        patterns:
+          - "org.mockito:*"
+      junit:
+        patterns:
+          - "org.junit.jupiter:*"
+          - "org.junit.platform:*"
+          - "org.junit.vintage:*"
+      bytebuddy:
+        patterns:
+          - "net.bytebuddy:*"
+
 #   - package-ecosystem: "npm"
 #     directory: "/ui"
 #     schedule:
