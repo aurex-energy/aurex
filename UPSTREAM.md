@@ -1,5 +1,21 @@
 # Upstream imports
 
+## 2026-12-03
+
+- **Path:** `AGENTS.md`, Gradle wrapper/build files, and `cnf/`
+- **Upstream:** `https://github.com/OpenEMS/openems`, branch `develop`
+- **Upstream commit:** `6352527cd770d063fb6dee335a75ac82d47e1dc1`
+- **Import commit:** `b142bb714` (`chore(import): take AGENTS.md, Gradle
+  wrapper and cnf from upstream develop @ 6352527cd770d063fb6dee335a75ac82d47e1dc1`)
+- **Taken:** `AGENTS.md`, `gradlew`, `gradlew.bat`, `gradle/`,
+  `gradle.properties`, `gradle.lockfile`, `settings.gradle.kts`,
+  `build.gradle.kts`, `cnf/`, `LICENSE-EPL-2.0`, and `LICENSE-AGPL-3.0`.
+- **Excluded:** UI, application bundles, `tools/`, `.bndrun` files, and
+  unrelated upstream repository content.
+- **Notes:** This PR is the unmodified upstream import. Aurex-specific build,
+  Dependabot, skills, and README adaptations will be handled separately after
+  the import merges.
+
 ## 2026-12-02
 
 - **Path:** `.github`
