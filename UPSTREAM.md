@@ -27,10 +27,22 @@
   projects are still required; the UI-test skill remains gated on `ui/`.
 - Updated the build workflow comment and README to reflect the imported
   wrapper, missing bundle and `.bndrun` inputs, and current automation.
-- Kept build, release, Docker, and documentation workflows manual-only. The
-  Gradle task listing fails because `:io.openems.backend.application` is
-  included but its directory is not imported. Build, resolve, and Checkstyle
-  remain unverified; no meaningful subset can be enabled yet.
+- Review confirmed that `AGENTS.md` has its expected `Working Style` section.
+  `build.gradle.kts` retains upstream OpenEMS namespace checks and task names;
+  `settings.gradle.kts` still includes app and documentation projects whose
+  directories have not been imported. `cnf/build.bnd` retains Maven Central/Bnd
+  dependency repositories and OpenEMS workingsets. No publishing or signing
+  setup or embedded credentials were found in the imported build files.
+- The local Temurin Java 25.0.5.1 matches the build requirement. All active
+  Maven Dependabot groups match dependencies listed in `cnf/pom.xml`.
+- `./gradlew --version` succeeds with Gradle 9.9.3.
+- `./gradlew tasks --console=plain` fails during configuration because the
+  included `:io.openems.backend.application` directory is missing.
+- `./gradlew build resolve checkstyleAll --console=plain` fails at the same
+  point; no task or dependency resolution ran.
+- Build, release, Docker, and documentation workflows remain manual-only.
+  Build, resolve, and Checkstyle are unverified, so no meaningful build subset
+  is enabled.
 
 ## 2026-12-02
 
