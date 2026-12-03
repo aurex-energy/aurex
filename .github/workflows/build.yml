@@ -1,4 +1,4 @@
-name: Build OpenEMS
+name: Build Aurex
 on:
   # Gated until Aurex imports the UI, bundle projects, and .bndrun build scaffolding.
   workflow_dispatch:
@@ -61,7 +61,7 @@ jobs:
           key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
           restore-keys: ${{ runner.os }}-node-
 
-      - name: Build OpenEMS UI
+      - name: Build Aurex UI
         run: |
           cd ui
           npm ci --prefer-offline --cache ~/.npm
