@@ -1,5 +1,5 @@
 name: Feature Request
-description: Suggest a feature for Aurex, the energy management software.
+description: Suggest a feature for Aurex.
 labels: ["type/enhancement"]
 body:
   - type: markdown
