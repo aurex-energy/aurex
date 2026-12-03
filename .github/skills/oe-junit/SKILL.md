@@ -3,7 +3,9 @@ name: oe-junit
 description: Use when writing or fixing Java tests in the OpenEMS OSGi/bnd workspace, including JUnit 4 and JUnit Jupiter tests.
 ---
 
-> **Next Pull prerequisite:** The Gradle wrapper and bundle workspace needed to run these tests are not imported yet.
+> **Aurex prerequisite:** The Gradle wrapper and `cnf/` are available, but
+> bundle projects are still being imported. Run bundle tests only after the
+> target bundle is present.
 
 # OpenEMS Java Test Skill
 

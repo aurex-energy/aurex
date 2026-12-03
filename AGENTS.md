@@ -62,3 +62,19 @@ Use JUnit 5 (Jupiter) for all Java tests; do not use JUnit 4. Use dedicated skil
 - Java pre-PR checks: `.\gradlew.bat checkstyleAll`; use `.\gradlew.bat buildEdge` or `.\gradlew.bat buildBackend` when app assembly/resolve behavior is affected.
 - App `.bndrun` files (`EdgeApp`, `BackendApp`, `BackendEdgeApp`) must keep their `buildpath`-style lists (`-runrequires`, `-runbundles`) sorted (`LC_ALL=C`, by bundle name). `tools/prepare-commit.sh` re-sorts and re-resolves them; after running a `resolve.*` task directly, check `git diff` for entries appended out of order and re-sort them.
 - Avoid blocking long-running/watch commands unless explicitly requested.
+
+## Aurex Repository Rules
+
+- Repository: `aurex-energy/ems`. It is an Aurex EMS derived from OpenEMS.
+- `main` is the integration branch because this repository does not yet have a
+  `develop` branch. Use feature branches and pull requests; do not push branch
+  changes directly to `main`.
+- Preserve upstream OpenEMS attribution and licence files. Do not remove or
+  weaken EPL-2.0 or AGPL-3.0 notices.
+- Keep the working tree focused on EMS code and its build foundation. Do not
+  import UI, application bundles, tools, or `.bndrun` files unless a separate
+  task explicitly requires them.
+- Do not enable release, Docker, or documentation publishing without a
+  reviewed Aurex destination and valid credentials.
+- Do not treat an empty or zero-project Gradle build as a successful build.
+  Import the required bundles before re-enabling Java CI.

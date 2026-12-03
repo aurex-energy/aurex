@@ -12,7 +12,7 @@ Aurex Energy's OpenEMS-based EMS project.
 
 ## Current State
 
-Build, release, Docker publishing, and documentation workflows are manual-only
-until the required Gradle, UI, bundle, and tooling directories are imported in
-the Next Pull. Dependabot currently updates GitHub Actions only; Maven, npm, and
-pip updates will be restored when their directories are available.
+Build, release, Docker publishing, and documentation workflows remain
+manual-only until the UI, bundle, and `.bndrun` build inputs are imported.
+Dependabot updates GitHub Actions and Maven dependencies under `/cnf`; npm and
+pip updates remain gated until `ui/` and `tools/integration_tests/` exist.
