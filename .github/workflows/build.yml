@@ -1,6 +1,6 @@
 name: Build OpenEMS
 on:
-  # Gated until Aurex imports the Gradle wrapper, UI, and .bndrun build scaffolding.
+  # Gated until Aurex imports the UI, bundle projects, and .bndrun build scaffolding.
   workflow_dispatch:
   
 jobs:
