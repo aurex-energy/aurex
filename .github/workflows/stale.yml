@@ -22,7 +22,7 @@ jobs:
             If it is still relevant, please comment or update the issue.
             Otherwise, it will be automatically closed in 14 days.
 
-            For further assistance, visit the [Aurex Energy support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L).
+            For further assistance, visit the [Aurex support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L).
           close-issue-message: |
             **This issue has been closed due to inactivity**
             ---
@@ -34,7 +34,7 @@ jobs:
             If it is still relevant, please update the PR.
             Otherwise, it will be automatically closed in 14 days.
 
-            Before updating, please review our [Contribution Guidelines](https://github.com/aurex-energy/ems/blob/main/.github/CONTRIBUTING.md) to ensure all required information is provided.
+            Before updating, please review our [Contribution Guidelines](https://github.com/aurex-energy/aurex/blob/main/.github/CONTRIBUTING.md) to ensure all required information is provided.
           close-pr-message: |
             **This PR has been closed due to inactivity**
             ---

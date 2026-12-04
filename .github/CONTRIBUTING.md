@@ -27,13 +27,13 @@ By contributing, you agree to respect the [Code of Conduct](CODE_OF_CONDUCT.md) 
 
 A great way to contribute to the project is to send a detailed report when you encounter an issue. We always appreciate a well-written, thorough bug report, and will thank you for it!
 
-To maintain clear and organized communication, please use the [Aurex Energy support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L) for questions and discussion.
+To maintain clear and organized communication, please use the [Aurex support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L) for questions and discussion.
 
 ⚠️ *Please refrain from opening empty pull requests solely for the purpose of discussing ideas. Instead, use the support channel to share and refine your concepts before submitting code changes.*
 
 ## 💡 Feature Requests
 
-Similar to issue reports, feature requests can be discussed in the [Aurex Energy support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L) before implementation. This helps ensure that ideas are reviewed before work begins.
+Similar to issue reports, feature requests can be discussed in the [Aurex support channel](https://aurex-energy.slack.com/archives/C0CNYU0800L) before implementation. This helps ensure that ideas are reviewed before work begins.
 
 When submitting a feature request, please be clear about the intended outcome and how it would relate to existing features. Providing detailed information helps in evaluating the request more effectively.
 
