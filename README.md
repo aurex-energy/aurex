@@ -1,7 +1,7 @@
 # Repository GitHub Configuration
 
 This repository contains GitHub configuration and contributor resources for
-Aurex is Aurex Energy's OpenEMS-based energy management software.
+Aurex is OpenEMS-based energy management software.
 
 ## Contents
 
