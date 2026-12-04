@@ -19,7 +19,7 @@ jobs:
       - name: Build Javadocs
         run: ./gradlew buildAggregatedJavadocs --continue
 
-      - name: Build Antora docs for Aurex Energy
+      - name: Build Antora docs for Aurex
         run: ./gradlew buildAntoraDocs --continue
 
       - name: Deploy to GitHub pages

@@ -1,4 +1,4 @@
-name: Prepare OpenEMS Release
+name: Prepare Aurex Release
 
 on:
   # Gated until Aurex imports the Gradle wrapper, UI, and release build scaffolding.
@@ -64,7 +64,7 @@ jobs:
           key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
           restore-keys: ${{ runner.os }}-node-
 
-      - name: Build OpenEMS UI
+      - name: Build Aurex UI
         run: |
           cd ui
           npm ci --prefer-offline --cache ~/.npm

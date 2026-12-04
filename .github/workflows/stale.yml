@@ -34,7 +34,7 @@ jobs:
             If it is still relevant, please update the PR.
             Otherwise, it will be automatically closed in 14 days.
 
-            Before updating, please review our [Contribution Guidelines](https://github.com/aurex-energy/ems/blob/main/.github/CONTRIBUTING.md) to ensure all required information is provided.
+            Before updating, please review our [Contribution Guidelines](https://github.com/aurex-energy/aurex/blob/main/.github/CONTRIBUTING.md) to ensure all required information is provided.
           close-pr-message: |
             **This PR has been closed due to inactivity**
             ---

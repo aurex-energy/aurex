@@ -1,4 +1,4 @@
-name: Build OpenEMS Docker Image
+name: Build Aurex Docker Image
 
 on:
   # Gated until Aurex imports the Docker tooling.
@@ -64,7 +64,7 @@ jobs:
             ghcr.io/aurex-energy/${{ matrix.image }}
           labels: |
             org.opencontainers.image.authors=Aurex Energy
-            org.opencontainers.image.title=Aurex Energy ${{ matrix.image }}
+            org.opencontainers.image.title=Aurex ${{ matrix.image }}
             org.opencontainers.image.vendor=Aurex Energy
           tags: |
             type=semver,pattern={{raw}},enable=${{ startsWith(github.ref, 'refs/tags/') }}

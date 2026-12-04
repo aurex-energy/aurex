@@ -65,7 +65,7 @@ Use JUnit 5 (Jupiter) for all Java tests; do not use JUnit 4. Use dedicated skil
 
 ## Aurex Repository Rules
 
-- Repository: `aurex-energy/ems`. It is an Aurex EMS derived from OpenEMS.
+- Repository: `aurex-energy/aurex`. Aurex is an energy management system derived from OpenEMS.
 - `main` is the integration branch because this repository does not yet have a
   `develop` branch. Use feature branches and pull requests; do not push branch
   changes directly to `main`.

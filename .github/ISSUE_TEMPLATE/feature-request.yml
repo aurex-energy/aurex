@@ -1,5 +1,5 @@
 name: Feature Request
-description: Got an idea for a feature Aurex Energy is missing? Submit your idea here!
+description: Got an idea for a feature Aurex is missing? Submit your idea here!
 labels: ["type/enhancement"]
 body:
   - type: markdown
